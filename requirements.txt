@@ -27,7 +27,7 @@ bandit==1.9.4
 
 # Transitive dependency security constraints
 werkzeug>=3.1.8
-protobuf>=7.34.1
+protobuf>=7.35.0
 pyasn1>=0.6.3
 urllib3>=2.7.0
 requests>=2.34.2
